@@ -146,3 +146,4 @@ def run_offline_extraction(doc_path: Path, doc_text: str, existing_items: list[E
         ),
         stories=stories,
     )
+

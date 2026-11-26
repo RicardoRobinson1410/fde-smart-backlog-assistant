@@ -36,3 +36,4 @@ def call_langchain_structured(
         "user_prompt": build_user_prompt(doc_text, existing_items, cfg, source_name),
     })
     return LLMExtractionPayload.model_validate(res)
+

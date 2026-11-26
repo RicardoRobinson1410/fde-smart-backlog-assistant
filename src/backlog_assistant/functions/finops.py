@@ -50,3 +50,4 @@ def append_audit_trail(result: BacklogAnalysisResult, cfg: ScenarioConfig) -> No
             fh.write(json.dumps(entry) + "\n")
     except Exception as exc:
         logger.warning("Audit log write skipped: %s", exc)
+
